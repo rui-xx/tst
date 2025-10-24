@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>武豊町 | 美しい自然と歴史がある町</title>
+  <link rel="stylesheet" type="text/css" href="css/reset.css">
+  <link rel="stylesheet" type="text/css" href="css/common.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <img src="images\rogo.png" alt="武豊町ロゴ" class="brand__logo">
+        <span class="brand__name">武豊町</span>
+      </a>
+
+      <!-- ハンバーガー（CSSだけで開閉） -->
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-label="メニューを開閉">
+      <label class="hamburger" for="nav-toggle" aria-hidden="true"><span></span></label>
+
+      <nav class="global-nav">
+        <a href="#topic">トピック</a>
+        <a href="#basic">基本情報</a>
+        <a href="#place">場所</a>
+        <a href="#spots">おすすめ観光地</a>
+        <a href="#guide">観光案内</a>
+        <a href="#events">イベント情報</a>
+        <a href="#life">移住・定住情報</a>
+        <a href="#biz">企業誘致</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーロー -->
+  <section class="hero" id="top" aria-label="メインビジュアル">
+    <img src="images\main.jpg" alt="武豊町の祭りの様子">
+    <div class="hero__copy">美しい自然と歴史がある町［武豊］</div>
+  </section>
+
+  <!-- トピック -->
+  <section class="section" id="topic">
+    <h2 class="sec-title">トピック</h2>
+
+    <div class="topic-card">
+      <button class="topic-btn" aria-label="前へ">＋</button>
+      <p class="topic-text">武豊町の新しい観光スポットがオープンしました</p>
+      <button class="topic-btn" aria-label="次へ">＋</button>
+    </div>
+  </section>
+
+  <!-- 基本情報 -->
+  <section class="section" id="basic">
+    <h2 class="sec-title">基本情報</h2>
+
+    <div class="info-card">
+      <div class="info-col">
+        <h3 class="info-col__title">町の概要</h3>
+        <dl class="info-table">
+          <div class="row"><dt>人口</dt><dd>約43,000人</dd></div>
+          <div class="row"><dt>面積</dt><dd>25.92 km²</dd></div>
+          <div class="row"><dt>設立</dt><dd>1955年</dd></div>
+          <div class="row"><dt>特産品</dt><dd>味噌・醸造</dd></div>
+        </dl>
+      </div>
+
+      <div class="info-col">
+        <h3 class="info-col__title">アクセス</h3>
+        <div class="info-block">
+          <p class="info-block__hd">電車でのアクセス</p>
+          <ul class="bullets">
+            <li>名鉄河和線「武豊駅」下車</li>
+            <li>JR武豊線「武豊駅」下車</li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <p class="info-block__hd">車でのアクセス</p>
+          <ul class="bullets">
+            <li>知多半島道路「半田IC」より約15分</li>
+            <li>国道247号線経由</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 場所 -->
+  <section class="section section--blue" id="place">
+    <h2 class="sec-title">場所</h2>
+
+    <div class="place-wrap">
+      <figure class="place-map">
+        <img src="images\map.png" alt="武豊町の地図">
+      </figure>
+
+      <article class="place-card">
+        <h3 class="place-card__title">武豊町について</h3>
+        <p>
+          愛知県知多半島の中央に位置する武豊町は、豊かな自然と歴史に恵まれたまちです。
+          古くから醸造業が盛んで、なかでも「たまり醤油」の産地として全国的に知られています。
+        </p>
+        <p>
+          また、町内には「武豊緑地」「冨貴駅前」など自然を感じられるスポットが多数。
+          祭礼では山車が町内を巡行し、地域の伝統文化を受け継いでいます。
+        </p>
+        <p>
+          名古屋市内や中部国際空港からのアクセスも良好で、暮らしやすさと観光の魅力が共存する地域です。
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- おすすめ観光地 -->
+  <section class="section" id="spots">
+    <h2 class="sec-title">おすすめ観光地</h2>
+
+    <!-- PC：3列グリッド／SP：縦カード -->
+    <div class="spots-grid">
+      <article class="spot">
+        <div class="thumb"><img src="images\01.jpg" alt="鶴弥カントリークラブ"></div>
+        <h3 class="spot__title">鶴弥カントリークラブ</h3>
+        <p class="spot__desc">
+          緑多いコースが広がるゴルフ場。四季折々の景観が楽しめます。多くのゴルファーに親しまれている人気スポットです。
+        </p>
+      </article>
+
+      <article class="spot">
+        <div class="thumb"><img src="images\02.jpg" alt="武雄神社"></div>
+        <h3 class="spot__title">武雄神社</h3>
+        <p class="spot__desc">
+          武運長久を祈願する歴史ある神社。檜皮葺の社殿が荘厳で、境内の静けさに心が癒やされます。
+        </p>
+      </article>
+
+      <article class="spot">
+        <div class="thumb"><img src="images\03.jpg" alt="アサリ池公園"></div>
+        <h3 class="spot__title">アサリ池公園</h3>
+        <p class="spot__desc">
+          アサリ池の周囲に整備された公園。四季の景色が楽しめ、散策や憩いの場として親しまれています。
+        </p>
+      </article>
+
+      <article class="spot">
+        <div class="thumb"><img src="images\04.jpg" alt="別宮池公園"></div>
+        <h3 class="spot__title">別宮池公園</h3>
+        <p class="spot__desc">
+          自然に囲まれた池畔の公園。ウォーキングや野鳥観察に最適で、静かな時間を過ごせます。
+        </p>
+      </article>
+
+      <article class="spot">
+        <div class="thumb"><img src="images\05.jpg" alt="碧南市港本町砂浜植物群落"></div>
+        <h3 class="spot__title">碧南市港本町砂浜植物群落</h3>
+        <p class="spot__desc">
+          シロバナハマナデシコなどの希少植物が自生。春〜夏にかけて可憐な花が咲き、観察を楽しめます。
+        </p>
+      </article>
+
+      <article class="spot">
+        <div class="thumb"><img src="images\06.jpg" alt="武豊緑地"></div>
+        <h3 class="spot__title">武豊緑地</h3>
+        <p class="spot__desc">
+          海風を感じる広場や遊歩道が整備された臨海緑地。夕景が美しく、ピクニックにも人気です。
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ダミーのアンカー（ヘッダーのメニュー連携用） -->
+  <div id="guide"></div>
+  <div id="events"></div>
+  <div id="life"></div>
+  <div id="biz"></div>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <p class="footer-hd">武豊町役場</p>
+        <p>〒470-2392</p>
+        <p>愛知県知多郡武豊町長尾山2番地</p>
+        <p>TEL: 0569-72-1111</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-link">観光案内</p>
+        <p class="footer-link">武豊町観光案内</p>
+        <p class="footer-link">イベント情報</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-link">リンク</p>
+        <p class="footer-link">移住・定住情報</p>
+        <p class="footer-link">企業誘致</p>
+      </div>
+    </div>
+
+    <div class="copyright">© 2025 武豊町. All rights reserved.</div>
+  </footer>
+</body>
+</html>
